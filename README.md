@@ -1,14 +1,11 @@
 ## Soe Min Thein · Mobile Engineer (iOS & Flutter)
 
-I've been shipping iOS and Flutter apps since 2019: e-commerce, streaming, learning apps, and the
-kind of enterprise systems that quietly replace a company's spreadsheets. I care about how an app
-holds up long after launch, so I lean on clean architecture and real test coverage, and I keep
-the code boring enough for the next person to move fast in it.
+I've been shipping iOS and Flutter apps to the stores since 2019: e-commerce, streaming, learning,
+and enterprise systems that replace a company's spreadsheets. I build for the long run, with clean
+architecture, real tests and code simple enough for the next person to move fast in. Lately, I've
+also been learning how to build with AI coding agents without lowering that bar.
 
-I'm currently a **Mobile Developer at Mega Z**, building a four-app ERP, and I'm open to
-full-time roles and freelance work.
-
-**Portfolio: [soeminthein.vercel.app](https://soeminthein.vercel.app/)**
+Open to full-time roles and freelance work · **[Portfolio](https://soeminthein.vercel.app/)**
 
 ## Shipped apps
 
@@ -42,15 +39,6 @@ as a self-study, and I do the assignments as mobile projects where I can. Highli
 
 My notes and assignment writeups go public when the course ends.
 
-## Experience
-
-- **Mobile Developer, Mega Z** (2023–now): a four-app Flutter ERP on one shared architecture,
-  real-time sync over WebSocket, split-screen tablet layouts, and Bitrise pipelines for every app.
-- **iOS Developer, Slazh** (2021–23): owned a production e-commerce app end to end, from
-  architecture to store release, including secure payment processing.
-- **Junior iOS Developer, Swan Arr Electronics** (2019–21): shipped features across several iOS
-  apps in an Agile team.
-
 ## Tech stack
 
 **iOS:** ![Swift](https://img.shields.io/badge/Swift-F54A2A?style=flat&logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat&logo=swift&logoColor=white) ![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=flat&logo=apple&logoColor=white) ![Combine](https://img.shields.io/badge/Combine-007AFF?style=flat&logo=swift&logoColor=white) ![RxSwift](https://img.shields.io/badge/RxSwift-B7178C?style=flat&logo=reactivex&logoColor=white) ![XCTest](https://img.shields.io/badge/XCTest-007AFF?style=flat&logo=apple&logoColor=white)
@@ -64,16 +52,6 @@ My notes and assignment writeups go public when the course ends.
 **Tooling:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Bitrise](https://img.shields.io/badge/Bitrise-683D87?style=flat&logo=bitrise&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0A0FFF?style=flat&logo=jira&logoColor=white)
 
 **Practices:** `Clean Architecture` `MVVM` `Repository Pattern` `SOLID` `Dependency Injection` `TDD`
-
-## Certifications
-
-- Meta iOS Developer (Meta)
-- Developing Mobile Apps with Flutter (IBM)
-- iOS App Development with Swift (University of Toronto)
-- Test-Driven Development (LearnQuest)
-- Claude Code in Action (Anthropic)
-
-[All certificates →](https://soeminthein.vercel.app/)
 
 ## Reach me
 
