@@ -2,6 +2,26 @@
 
 I'm currently working on mobile app development projects using Swift, UIKit, SwiftUI, and Flutter. I'm looking to collaborate on open-source projects related to mobile development. Fun fact: besides coding, I'm also a footballer who enjoys playing competitively in my free time.
 
+## Currently: AI-assisted engineering
+
+I'm working through Stanford's [CS146S: The Modern Software Developer](https://themodernsoftware.dev/)
+as a self-study, doing the assignments as mobile projects where I can. Highlights so far:
+
+- **[flutter-agent-skills](https://github.com/soemintheinsmt6/flutter-agent-skills)**: Claude Code
+  skills for Flutter.
+  - `flutter-feature` builds features test-first, and proves the new tests fail without the change.
+  - `bloc-bug-repro` and `riverpod-bug-repro` triage bug reports on those two libraries with a test
+    and an evidence-backed verdict.
+  - Tested in fresh sessions, with and without each skill.
+- **[mini-agent](https://github.com/soemintheinsmt6/mini-agent)**: a ~350-line coding agent on a
+  local model. I hardened it after a security review: 27 prompt-injection trials, and a fix for an
+  approval prompt that could hide what a file write would do.
+- **Open source:** wrote an `AGENTS.md` for riverpod. With it, an agent got past a broken
+  toolchain and ran the 84 code-generator tests it couldn't run without it. Testing it surfaced a
+  build-script bug I reported as [riverpod#4969](https://github.com/rrousselGit/riverpod/issues/4969).
+
+My notes and assignment writeups go public when the course ends.
+
 ## Tech Stack
 
 **Languages**
